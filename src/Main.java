@@ -41,7 +41,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        Student s1 = new Student("Bekhan", "250001", "Software Engineering");
+        Student s1 = new Student("Bekhan", "250001", "Smart Technologies");
         s1.updateGPA(3.8);
         s1.addCredits(24);
 
